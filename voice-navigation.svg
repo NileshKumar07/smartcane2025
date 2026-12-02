@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-label="Voice-led navigation illustration">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#F7F9FC"/><stop offset="1" stop-color="#EDF2F8"/></linearGradient>
+ <linearGradient id="route" x2="1" y2="1"><stop stop-color="#2878F0"/><stop offset="1" stop-color="#7658E8"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#17243B" flood-opacity=".10"/></filter>
+</defs>
+<rect width="640" height="320" rx="20" fill="url(#bg)"/>
+<g opacity=".62" stroke="#D6DFEA" stroke-width="2" fill="none">
+ <path d="M0 76H640M0 160H640M0 244H640M100 0V320M220 0V320M340 0V320M460 0V320M580 0V320"/>
+ <path d="M0 0L180 320M270 0L450 320M520 0L640 210"/>
+</g>
+<g filter="url(#shadow)">
+ <rect x="48" y="40" width="544" height="240" rx="18" fill="#fff" fill-opacity=".88"/>
+</g>
+<g fill="none" stroke="#D5DEE9" stroke-width="13" stroke-linecap="round">
+ <path d="M80 92H210L270 152H370L430 92H555"/>
+ <path d="M90 230H190L250 170H365L430 230H545"/>
+</g>
+<path d="M120 230L190 230L250 170L365 170L430 108L520 108" fill="none" stroke="url(#route)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 1"/>
+<path d="M498 90L520 108L498 126" fill="none" stroke="#7658E8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="120" cy="230" r="13" fill="#fff" stroke="#2878F0" stroke-width="7"/>
+<circle cx="520" cy="108" r="16" fill="#fff" stroke="#7658E8" stroke-width="7"/>
+<g transform="translate(280 48)" filter="url(#shadow)">
+ <rect width="156" height="66" rx="16" fill="#17243B"/>
+ <path d="M22 33c0-10 8-18 18-18s18 8 18 18v8a9 9 0 0 1-18 0v-8" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+ <path d="M64 25h70M64 39h50" stroke="#AFC9FF" stroke-width="5" stroke-linecap="round"/>
+ <path d="M78 66l-12 12v-12" fill="#17243B"/>
+</g>
+<g transform="translate(72 246)">
+ <rect width="122" height="24" rx="12" fill="#E5F0FF"/>
+ <circle cx="14" cy="12" r="4" fill="#2878F0"/>
+ <text x="27" y="16" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.2" fill="#2866C4">YOUR ROUTE</text>
+</g>
+</svg>
